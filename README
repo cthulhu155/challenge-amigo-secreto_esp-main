@@ -1,0 +1,25 @@
+# Amigo Secreto (Challenge)
+
+Aplicación web sencilla para ingresar nombres de amigos y realizar un sorteo aleatorio que determina al “amigo secreto”. Proyecto pensado para ejercitar la lógica de programación como variables, condicionales, funciones y listas, entre otros.
+## Funcionalidades
+- **Agregar nombres:** Por medio de un campo de texto y un botón **Añadir**.
+- **Validación:** Evita entradas vacías con un mensaje de alerta.
+- **Visualización:** Lista visible con todos los nombres agregados.
+- **Sorteo aleatorio:** Botón **Sortear Amigo** que elige un nombre al azar y lo muestra en pantalla.
+
+## Cómo ejecutar
+
+**(Live Server / VS Code):**
+1. Instala la extensión **Live Server**.
+2. Abre la carpeta del proyecto en VS Code.
+3. Clic derecho sobre `index.html` → **Open with Live Server**.
+
+## Uso
+1. Escribe un nombre en el campo de texto.
+2. Haz clic en **Añadir**.
+3. Repite hasta tener todos los participantes.
+4. Presiona **Sortear Amigo** para ver el nombre elegido.
+
+
+## Autor
+- Roberto Olivares (cthulhu155)
